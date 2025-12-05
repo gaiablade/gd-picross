@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://rqaj6l058qb6"]
+
+[ext_resource type="Script" uid="uid://cn3mfqruwm61m" path="res://addons/puzzleeditor/puzzleeditor_editor.gd" id="1_3y7s6"]
+
+[node name="PuzzleeditorEditor" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_3y7s6")

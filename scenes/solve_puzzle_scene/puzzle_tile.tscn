@@ -1,0 +1,43 @@
+[gd_scene load_steps=5 format=3 uid="uid://dla2tks6pp674"]
+
+[ext_resource type="Texture2D" uid="uid://cltg8qihb8n75" path="res://assets/ase/tileset-classic.png" id="1_xy1km"]
+[ext_resource type="Script" uid="uid://bdlmvxtlyi03l" path="res://scenes/solve_puzzle_scene/puzzle_tile.gd" id="2_167p2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_avljs"]
+atlas = ExtResource("1_xy1km")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_167p2"]
+resource_local_to_scene = true
+atlas = ExtResource("1_xy1km")
+region = Rect2(16, 0, 16, 16)
+
+[node name="PuzzleTile" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 48.0
+offset_bottom = 48.0
+script = ExtResource("2_167p2")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("AtlasTexture_avljs")
+
+[node name="TextureButton" type="TextureButton" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = SubResource("AtlasTexture_167p2")
+stretch_mode = 4
+
+[connection signal="gui_input" from="TextureButton" to="." method="_on_gui_input"]
+[connection signal="mouse_entered" from="TextureButton" to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="TextureButton" to="." method="_on_mouse_exited"]

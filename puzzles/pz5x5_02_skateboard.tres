@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PuzzleResource" load_steps=2 format=3 uid="uid://va7gq1v6v5hl"]
+
+[ext_resource type="Script" uid="uid://b1cyk8sv8234f" path="res://addons/puzzleeditor/puzzle_resource.gd" id="1_7g5h8"]
+
+[resource]
+script = ExtResource("1_7g5h8")
+WIDTH = 5
+HEIGHT = 5
+PUZZLE_ID = 2
+data = Array[Array]([[false, false, true, true, false], [false, false, false, true, true], [false, false, false, true, false], [false, false, false, true, true], [false, false, true, true, false]])
+metadata/_custom_type_script = "uid://b1cyk8sv8234f"

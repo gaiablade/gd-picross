@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PuzzleResource" load_steps=2 format=3 uid="uid://cgateo656qnvm"]
+
+[ext_resource type="Script" uid="uid://b1cyk8sv8234f" path="res://addons/puzzleeditor/puzzle_resource.gd" id="1_tecfa"]
+
+[resource]
+script = ExtResource("1_tecfa")
+WIDTH = 10
+HEIGHT = 10
+PUZZLE_ID = 4
+data = Array[Array]([[false, false, false, false, false, false, true, true, false, false], [false, false, false, false, false, true, false, false, true, false], [false, false, false, false, true, false, true, false, false, true], [false, false, false, true, false, false, false, true, false, true], [false, false, true, false, false, true, false, false, true, false], [false, true, false, false, true, false, false, true, false, false], [true, true, false, true, false, false, true, false, false, false], [true, false, true, false, false, true, false, false, false, false], [true, false, false, true, true, false, false, false, false, false], [true, true, true, true, false, false, false, false, false, false]])
+metadata/_custom_type_script = "uid://b1cyk8sv8234f"

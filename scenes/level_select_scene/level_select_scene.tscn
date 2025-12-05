@@ -1,0 +1,73 @@
+[gd_scene load_steps=8 format=3 uid="uid://de0dfehihi171"]
+
+[ext_resource type="Script" uid="uid://c0fhffum2vv5s" path="res://scenes/level_select_scene/level_select_scene.gd" id="1_3a0ly"]
+[ext_resource type="PackedScene" uid="uid://cbp7vdj5tnw7j" path="res://scenes/level_select_scene/level_selector_button.tscn" id="1_x0sku"]
+[ext_resource type="Resource" uid="uid://cam7ikoc4u7gh" path="res://puzzles/pz5x5_01_smiley.tres" id="2_3a0ly"]
+[ext_resource type="Resource" uid="uid://va7gq1v6v5hl" path="res://puzzles/pz5x5_02_skateboard.tres" id="4_xujgq"]
+[ext_resource type="Resource" uid="uid://bdaoy5rrnjyvk" path="res://puzzles/pz5x5_03_banana.tres" id="5_1ff52"]
+[ext_resource type="Resource" uid="uid://cgateo656qnvm" path="res://puzzles/pz10x10_04_pencil.tres" id="6_sc28i"]
+
+[sub_resource type="Theme" id="Theme_shadl"]
+Label/font_sizes/font_size = 48
+
+[node name="LevelSelectScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_shadl")
+script = ExtResource("1_3a0ly")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.21176471, 0.23921569, 0.2901961, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Level Select"
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="LevelGrid" type="HFlowContainer" parent="VBoxContainer/MarginContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 1
+
+[node name="LVL01" parent="VBoxContainer/MarginContainer/LevelGrid" instance=ExtResource("1_x0sku")]
+layout_mode = 2
+puzzle = ExtResource("2_3a0ly")
+
+[node name="LVL02" parent="VBoxContainer/MarginContainer/LevelGrid" instance=ExtResource("1_x0sku")]
+layout_mode = 2
+puzzle = ExtResource("4_xujgq")
+
+[node name="LVL03" parent="VBoxContainer/MarginContainer/LevelGrid" instance=ExtResource("1_x0sku")]
+layout_mode = 2
+puzzle = ExtResource("5_1ff52")
+
+[node name="LVL04" parent="VBoxContainer/MarginContainer/LevelGrid" instance=ExtResource("1_x0sku")]
+layout_mode = 2
+puzzle = ExtResource("6_sc28i")

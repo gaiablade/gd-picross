@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://pdodts2c1y5d"]
+
+[ext_resource type="Script" uid="uid://bb6uj8d0m33xb" path="res://addons/puzzleeditor/tile_button.gd" id="1_qwy6s"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qwy6s"]
+load_path = "res://.godot/imported/tileset-classic.png-20182c28d2f0ee99172f33627da615ed.ctex"
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_on1l5"]
+resource_local_to_scene = true
+atlas = SubResource("CompressedTexture2D_qwy6s")
+region = Rect2(16, 0, 16, 16)
+
+[node name="TileButton" type="TextureButton"]
+z_index = 5
+z_as_relative = false
+texture_filter = 1
+offset_right = 50.0
+offset_bottom = 50.0
+texture_normal = SubResource("AtlasTexture_on1l5")
+stretch_mode = 4
+script = ExtResource("1_qwy6s")
